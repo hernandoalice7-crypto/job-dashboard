@@ -324,7 +324,7 @@
    "vue_le": "2026-11-18"
   },
   "1a747e476b7fcf01": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Skaleet",
    "offre": {
     "company": "Skaleet",
@@ -435,7 +435,7 @@
    "vue_le": "2026-10-28"
   },
   "237b67003539fb3f": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Wavestone",
    "offre": {
     "company": "Wavestone",
@@ -869,7 +869,7 @@
    "vue_le": "2026-11-07"
   },
   "34b7a1303a343ed3": {
-   "derniere_vue": "2026-11-26",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Sia",
    "offre": {
     "company": "Sia",
@@ -913,7 +913,7 @@
    "vue_le": "2026-11-19"
   },
   "35aeb8fce3f8a824": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -1032,7 +1032,7 @@
    "vue_le": "2026-10-28"
   },
   "391bceefeda8dc50": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Strategia Partners",
@@ -1195,6 +1195,25 @@
    "titre": "Stage 2027           Consultant en organisation et stratégie junior       H/F",
    "vue_le": "2026-10-28"
   },
+  "3d26c2d4f81634d4": {
+   "derniere_vue": "2026-12-02",
+   "entreprise": "julhiet sterwen",
+   "offre": {
+    "company": "julhiet sterwen",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Neuilly-sur-Seine",
+    "published": "2026-12-01",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Stage de fin d'études - Consultant Stratégie & Innovation H/F",
+    "url": "https://fr.linkedin.com/jobs/view/stage-de-fin-d-%C3%A9tudes-consultant-strat%C3%A9gie-innovation-h-f-at-julhiet-sterwen-4496710136"
+   },
+   "titre": "Stage de fin d'études - Consultant Stratégie & Innovation H/F",
+   "vue_le": "2026-12-02"
+  },
   "3dab70ea3db6de25": {
    "derniere_vue": "2026-11-24",
    "entreprise": "Audiens",
@@ -1221,7 +1240,7 @@
    "vue_le": "2026-11-05"
   },
   "3f1595e018aadfdc": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Havas International - Paris",
    "offre": {
     "company": "Havas International - Paris",
@@ -1359,7 +1378,7 @@
    "vue_le": "2026-11-19"
   },
   "477920b24e7f7ff3": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Altman Solon",
    "offre": {
     "company": "Altman Solon",
@@ -1421,7 +1440,7 @@
    "vue_le": "2026-10-28"
   },
   "4b9ea444e7f87d06": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Simon-Kucher",
@@ -1565,7 +1584,7 @@
    "vue_le": "2026-11-23"
   },
   "4f0328aa43b7d014": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -2210,7 +2229,7 @@
    "vue_le": "2026-11-12"
   },
   "7094a3f7d39a5354": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "CMI",
@@ -2229,7 +2248,7 @@
    "vue_le": "2026-10-20"
   },
   "72199eadac60dcd5": {
-   "derniere_vue": "2026-11-26",
+   "derniere_vue": "2026-12-02",
    "entreprise": "KPMG France",
    "offre": {
     "company": "KPMG France",
@@ -2791,7 +2810,7 @@
    "vue_le": "2026-10-30"
   },
   "8c3d1be1c9dbb8d4": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Artimon",
    "offre": {
     "company": "Artimon",
@@ -2835,7 +2854,7 @@
    "vue_le": "2026-10-27"
   },
   "8e646310b9069100": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Tenzing Conseil",
    "offre": {
     "company": "Tenzing Conseil",
@@ -3017,15 +3036,15 @@
    "vue_le": "2026-10-26"
   },
   "989018853b31d58f": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
-    "company": "Cabinet (voir l'offre)",
+    "company": "Bain & Company",
     "contract": "stage",
-    "description": "",
+    "description": "Paris Consultant intern Entreprise Bain & Company est l’un des leaders mondiaux du Conseil en Stratégie et Management. Notre bureau parisien se classe parmi les tout premiers cabinets de conseil en France et offre, à ce titre, de très belles opportunités professionnelles. Poste Nous proposons un programme de stages qui débutera le 5 janvier 2026, aux étudiant(e)s en césure ou en dernière année, pour une durée de 5 à 6 mois (Programme Grande Ecole). En tant que membre à part entière d’une équipe, vous bénéficierez d’un encadrement quotidien dans votre apprentissage du métier et votre rôle sera le même qu’un “Associate Consultant” (analyste junior). Vous devrez faire appel à vos capacités d’analyse afin d’aider à la construction d’approches méthodologiques permettant d’apporter des résultats tangibles et durables aux clients Vous mettrez à l’épreuve et développerez vos compétences académiques et personnelles au quotidien Vous relèverez les défis les plus passionnants tout en travaillant aux côtés de pairs brillants et solidaires Profil Engagé(e) et ambitieux (se), vous avez développé une forte curiosité intellectuelle, une grande adaptabilité et le goût de l’effort. Vous maîtrisez parfaitement le français et l’anglais ; voire une ou plusieurs autres langues. Démarrage du stage le 7 septembre 2026. Les candidatures sont à soumettre entre 1 er janvier et le 28 février 2026. Les différents entretiens de recrutement se tiendront entre mars et avril 2026. Test de pré-qualification e",
     "duration_months": 0,
-    "location": "",
-    "published": "",
+    "location": "Bain & Company - Associate Consultant Intern",
+    "published": "2026-05-15",
     "salary": "",
     "source": "consultor",
     "start_date": "",
@@ -3061,7 +3080,7 @@
    "vue_le": "2026-10-26"
   },
   "9a3ffac02663e9d4": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Sopra Steria",
    "offre": {
     "company": "Sopra Steria",
@@ -3281,7 +3300,7 @@
    "vue_le": "2026-11-23"
   },
   "a2e4f2a716d3c281": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Advancy",
@@ -3400,7 +3419,7 @@
    "vue_le": "2026-11-01"
   },
   "a9243c560fafcfe7": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "EY-Parthenon",
    "offre": {
     "company": "EY-Parthenon",
@@ -3735,6 +3754,25 @@
    },
    "titre": "Stage - Ingénieur d'affaires (H/F)  - Lille",
    "vue_le": "2026-11-23"
+  },
+  "b8837f25cc758aa4": {
+   "derniere_vue": "2026-12-02",
+   "entreprise": "Talan",
+   "offre": {
+    "company": "Talan",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Paris",
+    "published": "2026-12-01",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Stage - Conseil en Stratégie (H/F)",
+    "url": "https://fr.linkedin.com/jobs/view/stage-conseil-en-strat%C3%A9gie-h-f-at-talan-4496624464"
+   },
+   "titre": "Stage - Conseil en Stratégie (H/F)",
+   "vue_le": "2026-12-02"
   },
   "b8e3b64448936d0b": {
    "derniere_vue": "2026-11-30",
@@ -4082,7 +4120,7 @@
    "vue_le": "2026-11-23"
   },
   "c43d0d406d808492": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Advancy",
@@ -4307,6 +4345,25 @@
    "titre": "Stage - Consultant Stratégie  – Paris/IDF – Gratification 1100-1500€ | 6 mois",
    "vue_le": "2026-10-30"
   },
+  "caf8c5dc0f85d551": {
+   "derniere_vue": "2026-12-02",
+   "entreprise": "CEVA Logistics",
+   "offre": {
+    "company": "CEVA Logistics",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "La Défense",
+    "published": "2026-11-27",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "INTERNSHIP - Global Strategic Planning & Performance - January 2027 La Défense (strategy role)",
+    "url": "https://fr.linkedin.com/jobs/view/internship-global-strategic-planning-performance-january-2027-la-d%C3%A9fense-strategy-role-at-ceva-logistics-4493897132"
+   },
+   "titre": "INTERNSHIP - Global Strategic Planning & Performance - January 2027 La Défense (strategy role)",
+   "vue_le": "2026-12-02"
+  },
   "cbfcab74b0408661": {
    "derniere_vue": "2026-10-28",
    "entreprise": "Wavestone",
@@ -4371,7 +4428,7 @@
    "vue_le": "2026-11-13"
   },
   "d028cf097829871f": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Faurecia",
    "offre": {
     "company": "Faurecia",
@@ -4503,7 +4560,7 @@
    "vue_le": "2026-10-26"
   },
   "d6d2b3171477004a": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Cabinet (voir l'offre)",
@@ -4541,7 +4598,7 @@
    "vue_le": "2026-11-13"
   },
   "d8d1eb83019561be": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Ares & Co",
    "offre": {
     "company": "Ares & Co",
@@ -4849,7 +4906,7 @@
    "vue_le": "2026-10-28"
   },
   "e5a135c6a6f4d04e": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Sia",
    "offre": {
     "company": "Sia",
@@ -4897,6 +4954,25 @@
    "entreprise": "Interpath",
    "titre": "Internship - Financial Restructuring I Consulting - Starting February 2027",
    "vue_le": "2026-11-05"
+  },
+  "e79b1fad508e8d53": {
+   "derniere_vue": "2026-12-02",
+   "entreprise": "Saegus",
+   "offre": {
+    "company": "Saegus",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Paris",
+    "published": "2026-12-01",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Consultant.e Stratégie & Déploiement IA - Stage de fin d'étude",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-e-strat%C3%A9gie-d%C3%A9ploiement-ia-stage-de-fin-d-%C3%A9tude-at-saegus-4496604955"
+   },
+   "titre": "Consultant.e Stratégie & Déploiement IA - Stage de fin d'étude",
+   "vue_le": "2026-12-02"
   },
   "e7d41e1adbc1b6df": {
    "derniere_vue": "2026-11-14",
@@ -5293,7 +5369,7 @@
    "vue_le": "2026-10-26"
   },
   "fcd12b41eb350c40": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-02",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "BNP Paribas",
