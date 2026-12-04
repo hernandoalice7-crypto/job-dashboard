@@ -324,7 +324,7 @@
    "vue_le": "2026-11-18"
   },
   "1a747e476b7fcf01": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Skaleet",
    "offre": {
     "company": "Skaleet",
@@ -371,6 +371,25 @@
    "entreprise": "Capgemini Invent",
    "titre": "Consultante / Consultant Aerospace & Defense - Stage",
    "vue_le": "2026-10-28"
+  },
+  "1f4dd92745639d3e": {
+   "derniere_vue": "2026-12-04",
+   "entreprise": "Sia",
+   "offre": {
+    "company": "Sia",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Lyon",
+    "published": "2026-12-01",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Final Year Internship Consultant - Transport, Manufacturing & Retail",
+    "url": "https://fr.linkedin.com/jobs/view/final-year-internship-consultant-transport-manufacturing-retail-at-sia-4496594966"
+   },
+   "titre": "Final Year Internship Consultant - Transport, Manufacturing & Retail",
+   "vue_le": "2026-12-04"
   },
   "1ff65fe2f3ddf713": {
    "derniere_vue": "2026-11-12",
@@ -435,7 +454,7 @@
    "vue_le": "2026-10-28"
   },
   "237b67003539fb3f": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Wavestone",
    "offre": {
     "company": "Wavestone",
@@ -542,7 +561,7 @@
    "vue_le": "2026-10-26"
   },
   "272eb76fc0ee78fc": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -718,7 +737,7 @@
    "vue_le": "2026-11-01"
   },
   "30276d467ba369fc": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-04",
    "entreprise": "NUVIA",
    "offre": {
     "company": "NUVIA",
@@ -868,6 +887,25 @@
    "titre": "Stage - Consultant/e SAP - BL SAP ARA - Lyon",
    "vue_le": "2026-11-07"
   },
+  "3403ad199f2d5bf3": {
+   "derniere_vue": "2026-12-04",
+   "entreprise": "Eviden",
+   "offre": {
+    "company": "Eviden",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Courbevoie",
+    "published": "2026-12-03",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Stage - Stratégie & Excellence Opérationnelle (SOE) (H/F)",
+    "url": "https://fr.linkedin.com/jobs/view/stage-strat%C3%A9gie-excellence-op%C3%A9rationnelle-soe-h-f-at-eviden-4495711395"
+   },
+   "titre": "Stage - Stratégie & Excellence Opérationnelle (SOE) (H/F)",
+   "vue_le": "2026-12-04"
+  },
   "34b7a1303a343ed3": {
    "derniere_vue": "2026-12-02",
    "entreprise": "Sia",
@@ -913,7 +951,7 @@
    "vue_le": "2026-11-19"
   },
   "35aeb8fce3f8a824": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -1069,6 +1107,25 @@
    "titre": "Praktikum Consulting (m/w/d), 100% - 6 Monate",
    "vue_le": "2026-11-19"
   },
+  "3a0feed96834e1b6": {
+   "derniere_vue": "2026-12-04",
+   "entreprise": "Sia",
+   "offre": {
+    "company": "Sia",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Lyon",
+    "published": "2026-12-01",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Final Year Internship - Management Consultant",
+    "url": "https://fr.linkedin.com/jobs/view/final-year-internship-management-consultant-at-sia-4496757195"
+   },
+   "titre": "Final Year Internship - Management Consultant",
+   "vue_le": "2026-12-04"
+  },
   "3a3771ff37f659d5": {
    "derniere_vue": "2026-11-18",
    "entreprise": "Artefact",
@@ -1196,7 +1253,7 @@
    "vue_le": "2026-10-28"
   },
   "3d26c2d4f81634d4": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "julhiet sterwen",
    "offre": {
     "company": "julhiet sterwen",
@@ -1240,7 +1297,7 @@
    "vue_le": "2026-11-05"
   },
   "3f1595e018aadfdc": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Havas International - Paris",
    "offre": {
     "company": "Havas International - Paris",
@@ -1378,7 +1435,7 @@
    "vue_le": "2026-11-19"
   },
   "477920b24e7f7ff3": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Altman Solon",
    "offre": {
     "company": "Altman Solon",
@@ -1476,6 +1533,44 @@
    },
    "titre": "Consultant-e / référent-e numérique responsable",
    "vue_le": "2026-11-07"
+  },
+  "4c5281fee1aaacf9": {
+   "derniere_vue": "2026-12-04",
+   "entreprise": "Europ Assistance",
+   "offre": {
+    "company": "Europ Assistance",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Saint-Denis",
+    "published": "2026-12-02",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Stage - Conseil en Stratégie, Transformation et IA H/F",
+    "url": "https://fr.linkedin.com/jobs/view/stage-conseil-en-strat%C3%A9gie-transformation-et-ia-h-f-at-europ-assistance-4497299828"
+   },
+   "titre": "Stage - Conseil en Stratégie, Transformation et IA H/F",
+   "vue_le": "2026-12-04"
+  },
+  "4c6cb6bbb1de9d5c": {
+   "derniere_vue": "2026-12-04",
+   "entreprise": "Protiviti France",
+   "offre": {
+    "company": "Protiviti France",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Lyon",
+    "published": "2026-12-01",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Stage de fin d’études Consultant H/F",
+    "url": "https://fr.linkedin.com/jobs/view/stage-de-fin-d%E2%80%99%C3%A9tudes-consultant-h-f-at-protiviti-france-4494815892"
+   },
+   "titre": "Stage de fin d’études Consultant H/F",
+   "vue_le": "2026-12-04"
   },
   "4d3058f4a5ac8cc4": {
    "derniere_vue": "2026-11-30",
@@ -1584,7 +1679,7 @@
    "vue_le": "2026-11-23"
   },
   "4f0328aa43b7d014": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -1603,7 +1698,7 @@
    "vue_le": "2026-10-26"
   },
   "4f03490b73343e38": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-04",
    "entreprise": "MASAÏ",
    "offre": {
     "company": "MASAÏ",
@@ -1889,7 +1984,7 @@
    "vue_le": "2026-11-13"
   },
   "62555597d971a1f9": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-04",
    "entreprise": "SEPHORA",
    "offre": {
     "company": "SEPHORA",
@@ -2810,7 +2905,7 @@
    "vue_le": "2026-10-30"
   },
   "8c3d1be1c9dbb8d4": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Artimon",
    "offre": {
     "company": "Artimon",
@@ -2854,7 +2949,7 @@
    "vue_le": "2026-10-27"
   },
   "8e646310b9069100": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Tenzing Conseil",
    "offre": {
     "company": "Tenzing Conseil",
@@ -3080,7 +3175,7 @@
    "vue_le": "2026-10-26"
   },
   "9a3ffac02663e9d4": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Sopra Steria",
    "offre": {
     "company": "Sopra Steria",
@@ -3419,7 +3514,7 @@
    "vue_le": "2026-11-01"
   },
   "a9243c560fafcfe7": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "EY-Parthenon",
    "offre": {
     "company": "EY-Parthenon",
@@ -3756,7 +3851,7 @@
    "vue_le": "2026-11-23"
   },
   "b8837f25cc758aa4": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Talan",
    "offre": {
     "company": "Talan",
@@ -4101,7 +4196,7 @@
    "vue_le": "2026-10-28"
   },
   "c2fd86a1429ef897": {
-   "derniere_vue": "2026-11-23",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Capgemini Invent",
    "offre": {
     "company": "Capgemini Invent",
@@ -4346,7 +4441,7 @@
    "vue_le": "2026-10-30"
   },
   "caf8c5dc0f85d551": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "CEVA Logistics",
    "offre": {
     "company": "CEVA Logistics",
@@ -4906,7 +5001,7 @@
    "vue_le": "2026-10-28"
   },
   "e5a135c6a6f4d04e": {
-   "derniere_vue": "2026-12-02",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Sia",
    "offre": {
     "company": "Sia",
@@ -5093,7 +5188,7 @@
    "vue_le": "2026-10-31"
   },
   "f2717a2c73ac45ec": {
-   "derniere_vue": "2026-11-30",
+   "derniere_vue": "2026-12-04",
    "entreprise": "Volvo Group",
    "offre": {
     "company": "Volvo Group",
@@ -5135,6 +5230,25 @@
    },
    "titre": "Stage de fin d'études - Consultant Stratégie & Innovation H/F",
    "vue_le": "2026-11-20"
+  },
+  "f2d7cf708b7dd519": {
+   "derniere_vue": "2026-12-04",
+   "entreprise": "SAVENCIA",
+   "offre": {
+    "company": "SAVENCIA",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Viroflay",
+    "published": "2026-12-03",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Stagiaire à la direction Stratégie et Transformation (H/F/X)",
+    "url": "https://fr.linkedin.com/jobs/view/stagiaire-%C3%A0-la-direction-strat%C3%A9gie-et-transformation-h-f-x-at-savencia-4497143243"
+   },
+   "titre": "Stagiaire à la direction Stratégie et Transformation (H/F/X)",
+   "vue_le": "2026-12-04"
   },
   "f2da6b4383e0e3ff": {
    "derniere_vue": "2026-11-06",
