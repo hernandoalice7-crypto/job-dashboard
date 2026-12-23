@@ -325,7 +325,7 @@
    "vue_le": "2026-10-28"
   },
   "15463f03026deb37": {
-   "derniere_vue": "2026-12-19",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Opella",
    "offre": {
     "company": "Opella",
@@ -333,7 +333,7 @@
     "description": "",
     "duration_months": 0,
     "location": "Neuilly-sur-Seine",
-    "published": "2026-12-01",
+    "published": "2026-12-23",
     "salary": "",
     "source": "linkedin",
     "start_date": "",
@@ -379,6 +379,25 @@
    "entreprise": "Capgemini Invent",
    "titre": "Consultante / Consultant CIO Advisory - Stage",
    "vue_le": "2026-10-28"
+  },
+  "18b338e5ca450fe7": {
+   "derniere_vue": "2026-12-23",
+   "entreprise": "Alcimed",
+   "offre": {
+    "company": "Alcimed",
+    "contract": "stage",
+    "description": "",
+    "duration_months": 0,
+    "location": "Lyon",
+    "published": "2026-12-22",
+    "salary": "",
+    "source": "linkedin",
+    "start_date": "",
+    "title": "Stage de fin d’études – Consultant Explorateur H/F",
+    "url": "https://fr.linkedin.com/jobs/view/stage-de-fin-d%E2%80%99%C3%A9tudes-%E2%80%93-consultant-explorateur-h-f-at-alcimed-4504481113"
+   },
+   "titre": "Stage de fin d’études – Consultant Explorateur H/F",
+   "vue_le": "2026-12-23"
   },
   "18b4163fd8e60e6c": {
    "derniere_vue": "2026-11-24",
@@ -469,7 +488,7 @@
    "vue_le": "2026-10-26"
   },
   "1af3ffd9e7fc5ad0": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Magellan",
    "offre": {
     "company": "Magellan",
@@ -488,7 +507,7 @@
    "vue_le": "2026-12-16"
   },
   "1b464c6c6338e896": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Advens",
    "offre": {
     "company": "Advens",
@@ -525,7 +544,7 @@
    "vue_le": "2026-10-28"
   },
   "1f4dd92745639d3e": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Sia",
    "offre": {
     "company": "Sia",
@@ -594,7 +613,7 @@
    "vue_le": "2026-11-04"
   },
   "219d1e543c1480b3": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Accord Healthcare",
    "offre": {
     "company": "Accord Healthcare",
@@ -613,7 +632,7 @@
    "vue_le": "2026-12-22"
   },
   "221c36e859acc587": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "KPMG France",
    "offre": {
     "company": "KPMG France",
@@ -644,7 +663,7 @@
    "vue_le": "2026-10-28"
   },
   "237b67003539fb3f": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Wavestone",
    "offre": {
     "company": "Wavestone",
@@ -751,7 +770,7 @@
    "vue_le": "2026-10-26"
   },
   "272eb76fc0ee78fc": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -896,7 +915,7 @@
    "vue_le": "2026-10-28"
   },
   "2bcce923bdc88f7f": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "fortil",
    "offre": {
     "company": "fortil",
@@ -921,7 +940,7 @@
    "vue_le": "2026-10-28"
   },
   "2be9cb32d36a9bdb": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "SUEZ",
    "offre": {
     "company": "SUEZ",
@@ -1255,7 +1274,7 @@
    "vue_le": "2026-11-19"
   },
   "35aeb8fce3f8a824": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -1374,7 +1393,7 @@
    "vue_le": "2026-10-28"
   },
   "38fbf55f5d238879": {
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-23",
    "entreprise": "IBM",
    "offre": {
     "company": "IBM",
@@ -1393,12 +1412,12 @@
    "vue_le": "2026-12-19"
   },
   "391bceefeda8dc50": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Strategia Partners",
     "contract": "stage",
-    "description": "Paris Consultant(e) stragiaire Entreprise Strategia Partners est un cabinet international de conseil en stratégie avec des bureaux à Paris, Zurich, New York et Shanghai. Strategia Partners accompagne les directions générales des grands groupes dans leurs stratégies de croissance et d'allocation de ressources, ainsi que les fonds d'investissement et leurs participations dans leurs projets stratégiques. Strategia Partners possède une expertise approfondie dans des domaines variés tels que les biens de grande consommation, le luxe, la santé, les nouvelles technologies, les services aux entreprises, l'énergie et la mobilité. Poste Nous sommes un cabinet de conseil dynamique et en forte croissance, en France comme à l'international . Nous offrons à cet égard des évolutions de carrière rapides ainsi qu’une forte exposition client . Vous accompagnerez nos clients dans l’élaboration et la mise en œuvre de leur stratégie, en France et à l’étranger. Vous réaliserez et présenterez différents types d’analyses permettant de répondre aux défis stratégiques et d’identifier les opportunités de croissance de nos clients. Vous serez notamment exposé(e) à des analyses de marché, concurrentielles, économiques, de modèles d'activité et d'options stratégiques. Vous participerez aux réunions en interne et aux réunions clients, avec des déplacements en France et à l’étranger à prévoir. Profil Vous êtes diplômé(e) d’une Grande Ecole de commerce ou d’ingénieurs (HEC, ESCP, ESSEC, Polytechnique, Centra",
+    "description": "Paris Consultant(e) stragiaire Entreprise Strategia Partners est un cabinet international de conseil en stratÃ©gie avec des bureaux Ã  Paris, Zurich, New York et Shanghai. Strategia Partners accompagne les directions gÃ©nÃ©rales des grands groupes dans leurs stratÃ©gies de croissance et d'allocation de ressources, ainsi que les fonds d'investissement et leurs participations dans leurs projets stratÃ©giques. Strategia Partners possÃ¨de une expertise approfondie dans des domaines variÃ©s tels que les biens de grande consommation, le luxe, la santÃ©, les nouvelles technologies, les services aux entreprises, l'Ã©nergie et la mobilitÃ©. Poste Nous sommes un cabinet de conseil dynamique et en forte croissance, en France comme Ã  l'international . Nous offrons Ã  cet Ã©gard des Ã©volutions de carriÃ¨re rapides ainsi quâune forte exposition client . Vous accompagnerez nos clients dans lâÃ©laboration et la mise en Åuvre de leur stratÃ©gie, en France et Ã  lâÃ©tranger. Vous rÃ©aliserez et prÃ©senterez diffÃ©rents types dâanalyses permettant de rÃ©pondre aux dÃ©fis stratÃ©giques et dâidentifier les opportunitÃ©s de croissance de nos clients. Vous serez notamment exposÃ©(e) Ã  des analyses de marchÃ©, concurrentielles, Ã©conomiques, de modÃ¨les d'activitÃ© et d'options stratÃ©giques. Vous participerez aux rÃ©unions en interne et aux rÃ©unions clients, avec des dÃ©placements en France et Ã  lâÃ©tranger Ã  prÃ©voir. Profil Vous Ãªtes diplÃ´mÃ©(e) dâune Grande Ecole de commer",
     "duration_months": 0,
     "location": "Strategia Partners - Consultant(e) stagiaire",
     "published": "2026-05-15",
@@ -1431,7 +1450,7 @@
    "vue_le": "2026-11-19"
   },
   "3a0feed96834e1b6": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Sia",
    "offre": {
     "company": "Sia",
@@ -1469,7 +1488,7 @@
    "vue_le": "2026-10-28"
   },
   "3a9c217cfc9cee8d": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Stan",
    "offre": {
     "company": "Stan",
@@ -1614,7 +1633,7 @@
    "vue_le": "2026-10-28"
   },
   "3d26c2d4f81634d4": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "julhiet sterwen",
    "offre": {
     "company": "julhiet sterwen",
@@ -1834,7 +1853,7 @@
    "vue_le": "2026-11-19"
   },
   "46a49289420033ab": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Capgemini Invent",
    "offre": {
     "company": "Capgemini Invent",
@@ -1853,7 +1872,7 @@
    "vue_le": "2026-12-22"
   },
   "477920b24e7f7ff3": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Altman Solon",
    "offre": {
     "company": "Altman Solon",
@@ -1934,7 +1953,7 @@
    "vue_le": "2026-12-22"
   },
   "4b9ea444e7f87d06": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Simon-Kucher",
@@ -1991,7 +2010,7 @@
    "vue_le": "2026-12-04"
   },
   "4c6cb6bbb1de9d5c": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Protiviti France",
    "offre": {
     "company": "Protiviti France",
@@ -2010,7 +2029,7 @@
    "vue_le": "2026-12-04"
   },
   "4d3058f4a5ac8cc4": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "KALI GROUP",
    "offre": {
     "company": "KALI GROUP",
@@ -2116,7 +2135,7 @@
    "vue_le": "2026-11-23"
   },
   "4f0328aa43b7d014": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -2812,7 +2831,7 @@
    "vue_le": "2026-12-22"
   },
   "6cf81bb948bc1116": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "DV GROUP",
    "offre": {
     "company": "DV GROUP",
@@ -2913,7 +2932,7 @@
    "vue_le": "2026-11-12"
   },
   "7094a3f7d39a5354": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "CMI",
@@ -2951,7 +2970,7 @@
    "vue_le": "2026-11-17"
   },
   "72c2da0ca6f7c30c": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Sia",
    "offre": {
     "company": "Sia",
@@ -3238,7 +3257,7 @@
    "vue_le": "2026-11-05"
   },
   "7e09766114e407e4": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Gan Assurances",
    "offre": {
     "company": "Gan Assurances",
@@ -3257,7 +3276,7 @@
    "vue_le": "2026-12-19"
   },
   "7e6017f225090689": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Asys",
    "offre": {
     "company": "Asys",
@@ -3265,7 +3284,7 @@
     "description": "",
     "duration_months": 0,
     "location": "Lyon",
-    "published": "2026-12-14",
+    "published": "2026-12-23",
     "salary": "",
     "source": "linkedin",
     "start_date": "",
@@ -3728,7 +3747,7 @@
    "vue_le": "2026-10-27"
   },
   "8e646310b9069100": {
-   "derniere_vue": "2026-12-21",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Tenzing Conseil",
    "offre": {
     "company": "Tenzing Conseil",
@@ -3753,7 +3772,7 @@
    "vue_le": "2026-10-28"
   },
   "8f9388bf50612d1f": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -3910,7 +3929,7 @@
    "vue_le": "2026-10-26"
   },
   "989018853b31d58f": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Bain & Company",
@@ -3954,7 +3973,7 @@
    "vue_le": "2026-10-26"
   },
   "9a3ffac02663e9d4": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Sopra Steria",
    "offre": {
     "company": "Sopra Steria",
@@ -4036,7 +4055,7 @@
    "vue_le": "2026-10-20"
   },
   "9cebea424592de93": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Museum Studio",
    "offre": {
     "company": "Museum Studio",
@@ -4044,7 +4063,7 @@
     "description": "",
     "duration_months": 0,
     "location": "Ville de Paris",
-    "published": "2026-12-03",
+    "published": "2026-12-22",
     "salary": "",
     "source": "linkedin",
     "start_date": "",
@@ -4117,7 +4136,7 @@
    "vue_le": "2026-10-26"
   },
   "9f0b9388e3f7e9e4": {
-   "derniere_vue": "2026-12-20",
+   "derniere_vue": "2026-12-23",
    "entreprise": "otimo",
    "offre": {
     "company": "otimo",
@@ -4212,7 +4231,7 @@
    "vue_le": "2026-11-23"
   },
   "a2e4f2a716d3c281": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Advancy",
@@ -4670,7 +4689,7 @@
    "vue_le": "2026-10-26"
   },
   "b2f6bd108f3d9fc4": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Jobagri - L'emploi agricole",
    "offre": {
     "company": "Jobagri - L'emploi agricole",
@@ -4795,7 +4814,7 @@
    "vue_le": "2026-11-23"
   },
   "b8837f25cc758aa4": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Talan",
    "offre": {
     "company": "Talan",
@@ -4803,7 +4822,7 @@
     "description": "",
     "duration_months": 0,
     "location": "Paris",
-    "published": "2026-12-01",
+    "published": "2026-12-22",
     "salary": "",
     "source": "linkedin",
     "start_date": "",
@@ -5178,7 +5197,7 @@
    "vue_le": "2026-11-23"
   },
   "c43d0d406d808492": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Advancy",
@@ -5392,7 +5411,7 @@
    "vue_le": "2026-10-30"
   },
   "c8d362f99b1db1f4": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "The Salmon Consulting",
    "offre": {
     "company": "The Salmon Consulting",
@@ -5549,7 +5568,7 @@
    "vue_le": "2026-11-03"
   },
   "d101898f048b34f3": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Sogelink France",
    "offre": {
     "company": "Sogelink France",
@@ -5694,12 +5713,12 @@
    "vue_le": "2026-10-26"
   },
   "d6d2b3171477004a": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "Cabinet (voir l'offre)",
     "contract": "stage",
-    "description": "Paris, Lille Stagiaire Poste Descriptif du poste Nous recrutons actuellement nos stagiaires de fin d'Ã©tudes pour 2027. Nous sommes Ã  la recherche de talents qui auront Ã  cÅur de participer Ã  des missions de conseil en transformation auprÃ¨s de nos clients, majoritairement issus des secteurs de l'Ã©nergie, de l'industrie, des transports et de la mobilitÃ©, des services financiers et du retail. Vos futures missions AccompagnÃ© dÃ¨s votre arrivÃ©e par un ou une mentor, vous vivez pendant 6 mois une vÃ©ritable expÃ©rience de Consultant. Vous Ãªtes formÃ© au mÃ©tier de Consultant â Sur le terrain et grÃ¢ce Ã  notre programme de formation Â« Bartle Academy Â», vous dÃ©veloppez progressivement les compÃ©tences et mÃ©thodes indispensables au mÃ©tier de Consultant. Vous apprenez Ã©galement Ã  intÃ©grer l'intelligence artificielle dans votre quotidien de Consultant, pour accÃ©lÃ©rer vos analyses, explorer de nouvelles approches, enrichir vos rÃ©flexions et gagner en efficacitÃ© dans la production de vos livrables, tout en dÃ©veloppant votre esprit critique sur les usages de ces outils. Vous participez Ã  une ou plusieurs missions de conseil â Vous travaillez en collaboration avec une Ã©quipe de Consultants Bartle auprÃ¨s de nos clients et apportez votre rigueur, votre curiositÃ© et votre crÃ©ativitÃ© pour les accompagner dans leurs transformations. Vous intervenez sur l'ensemble du projet, du cadrage stratÃ©gique Ã  la mise en Åuvre opÃ©rationnelle, et Ãªtes en relation direc",
+    "description": "Paris, Lille Stagiaire Poste Descriptif du poste Nous recrutons actuellement nos stagiaires de fin d'études pour 2027. Nous sommes à la recherche de talents qui auront à cœur de participer à des missions de conseil en transformation auprès de nos clients, majoritairement issus des secteurs de l'énergie, de l'industrie, des transports et de la mobilité, des services financiers et du retail. Vos futures missions Accompagné dès votre arrivée par un ou une mentor, vous vivez pendant 6 mois une véritable expérience de Consultant. Vous êtes formé au métier de Consultant — Sur le terrain et grâce à notre programme de formation « Bartle Academy », vous développez progressivement les compétences et méthodes indispensables au métier de Consultant. Vous apprenez également à intégrer l'intelligence artificielle dans votre quotidien de Consultant, pour accélérer vos analyses, explorer de nouvelles approches, enrichir vos réflexions et gagner en efficacité dans la production de vos livrables, tout en développant votre esprit critique sur les usages de ces outils. Vous participez à une ou plusieurs missions de conseil — Vous travaillez en collaboration avec une équipe de Consultants Bartle auprès de nos clients et apportez votre rigueur, votre curiosité et votre créativité pour les accompagner dans leurs transformations. Vous intervenez sur l'ensemble du projet, du cadrage stratégique à la mise en œuvre opérationnelle, et êtes en relation directe avec les équipes dirigeantes de nos clients ",
     "duration_months": 0,
     "location": "",
     "published": "2026-09-01",
@@ -5751,7 +5770,7 @@
    "vue_le": "2026-12-22"
   },
   "d8d1eb83019561be": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Ares & Co",
    "offre": {
     "company": "Ares & Co",
@@ -5789,7 +5808,7 @@
    "vue_le": "2026-10-28"
   },
   "d8fb0835fe1b4d31": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "CEA",
    "offre": {
     "company": "CEA",
@@ -5959,7 +5978,7 @@
    "vue_le": "2026-12-22"
   },
   "dd8c7b42564f23c5": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "INDEFI",
    "offre": {
     "company": "INDEFI",
@@ -5984,7 +6003,7 @@
    "vue_le": "2026-10-29"
   },
   "dedb3f9e73b0fa1b": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Extia",
    "offre": {
     "company": "Extia",
@@ -6079,7 +6098,7 @@
    "vue_le": "2026-12-22"
   },
   "e12e282102673017": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Wavestone",
    "offre": {
     "company": "Wavestone",
@@ -6461,7 +6480,7 @@
    "vue_le": "2026-11-20"
   },
   "f2d7cf708b7dd519": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "SAVENCIA",
    "offre": {
     "company": "SAVENCIA",
@@ -6524,7 +6543,7 @@
    "vue_le": "2026-12-20"
   },
   "f51ab768e4606d5d": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Deloitte",
    "offre": {
     "company": "Deloitte",
@@ -6769,7 +6788,7 @@
    "vue_le": "2026-10-26"
   },
   "fcd12b41eb350c40": {
-   "derniere_vue": "2026-12-22",
+   "derniere_vue": "2026-12-23",
    "entreprise": "Cabinet (voir l'offre)",
    "offre": {
     "company": "BNP Paribas",
